@@ -1,3 +1,12 @@
+import Hero from "@/components/hero";
+import performanceImage from "../../../public/performance.jpg";
+
 export default function PerformancePage() {
-  return <div>Performance Page</div>;
+  return (
+    <Hero
+      imageData={performanceImage}
+      imageAlt="performance"
+      title="Performance"
+    />
+  );
 }
